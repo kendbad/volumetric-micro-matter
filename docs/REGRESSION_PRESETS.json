@@ -1,0 +1,63 @@
+{
+  "stage": "Stage A — Volumetric Form Lab",
+  "schemaVersion": 1,
+  "specimens": [
+    {
+      "id": "geology",
+      "code": "A-01",
+      "title": "Thanh Vân Đoạn Nhai",
+      "methodSignature": "stratified-3d-density-surface-nets",
+      "defaultSeeds": { "sceneSeed": 10824, "formSeed": 41082, "substrateSeed": 7319, "detailSeed": 90421 },
+      "regressionCamera": { "target": [0.1, 2.0, 0.0], "yaw": 0.62, "pitch": 0.24, "distance": 10.6 }
+    },
+    {
+      "id": "mineral",
+      "code": "A-02",
+      "title": "Huyền Ngọc Tinh Quặng",
+      "methodSignature": "anisotropic-cleavage-sdf-faceted-crystal",
+      "defaultSeeds": { "sceneSeed": 22419, "formSeed": 58201, "substrateSeed": 14920, "detailSeed": 66712 },
+      "regressionCamera": { "target": [0.0, 1.75, 0.0], "yaw": 0.78, "pitch": 0.30, "distance": 8.8 }
+    },
+    {
+      "id": "flora",
+      "code": "A-03",
+      "title": "Cổ Tùng Bàn Căn",
+      "methodSignature": "vascular-tropism-smin-convolution-canopy",
+      "defaultSeeds": { "sceneSeed": 30917, "formSeed": 77104, "substrateSeed": 28512, "detailSeed": 44890 },
+      "regressionCamera": { "target": [0.2, 2.7, 0.0], "yaw": 0.72, "pitch": 0.18, "distance": 11.4 }
+    },
+    {
+      "id": "mythic_bio",
+      "code": "A-04",
+      "title": "Linh San Hô Quỳnh Liên",
+      "methodSignature": "3d-differential-morphogenesis-helical-lamella",
+      "defaultSeeds": { "sceneSeed": 41802, "formSeed": 63914, "substrateSeed": 50128, "detailSeed": 88219 },
+      "regressionCamera": { "target": [0.0, 2.35, 0.0], "yaw": 0.55, "pitch": 0.24, "distance": 9.8 }
+    },
+    {
+      "id": "fluid",
+      "code": "A-05",
+      "title": "Phi Bộc Lưu Tuyền",
+      "methodSignature": "shallow-water-2d-sim-ballistic-waterfall-refraction",
+      "defaultSeeds": { "sceneSeed": 51728, "formSeed": 84210, "substrateSeed": 39104, "detailSeed": 71522 },
+      "regressionCamera": { "target": [0.0, 1.35, 0.7], "yaw": 0.62, "pitch": 0.28, "distance": 10.6 }
+    },
+    {
+      "id": "atmosphere",
+      "code": "A-06",
+      "title": "Vân Hải Khí Lưu",
+      "methodSignature": "3d-orographic-curl-cloud-raymarch",
+      "defaultSeeds": { "sceneSeed": 62319, "formSeed": 91504, "substrateSeed": 47218, "detailSeed": 29481 },
+      "regressionCamera": { "target": [0.0, 2.35, 0.0], "yaw": 0.72, "pitch": 0.22, "distance": 11.2 }
+    },
+    {
+      "id": "qi_element",
+      "code": "A-07",
+      "title": "Ngưng Linh Huyền Mạch",
+      "methodSignature": "3d-coupled-elemental-qi-curl-phase-condensation",
+      "defaultSeeds": { "sceneSeed": 73411, "formSeed": 29841, "substrateSeed": 61037, "detailSeed": 15923 },
+      "regressionCamera": { "target": [0.0, 2.45, 0.0], "yaw": 0.68, "pitch": 0.22, "distance": 10.6 }
+    }
+  ],
+  "arbitrarySeedRegressionChecks": [1, 42, 1337, 202612, 987654321, 424242]
+}
